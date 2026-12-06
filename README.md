@@ -3,7 +3,7 @@
 </p>
 
 <!-- bio goes here -->
-
+CS, Financial Engineering and Applied Math @ Columbia University 
 <p align="center">
   <a href="https://www.linkedin.com/in/alina-du31415"><img src="https://img.shields.io/badge/linkedin-0A66C2?style=flat&logo=linkedin&logoColor=white" /></a>
   <a href="https://alinadu.com"><img src="https://img.shields.io/badge/website-E34C26?style=flat" /></a>
