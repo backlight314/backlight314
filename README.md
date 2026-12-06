@@ -5,8 +5,8 @@
 <!-- bio goes here -->
 
 <p align="center">
-  <a href="https://linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/linkedin-0A66C2?style=flat&logo=linkedin&logoColor=white" /></a>
-  <a href="https://yoursite.com"><img src="https://img.shields.io/badge/website-E34C26?style=flat" /></a>
+  <a href="https://www.linkedin.com/in/alina-du31415"><img src="https://img.shields.io/badge/linkedin-0A66C2?style=flat&logo=linkedin&logoColor=white" /></a>
+  <a href="https://alinadu.com"><img src="https://img.shields.io/badge/website-E34C26?style=flat" /></a>
   <img src="https://komarev.com/ghpvc/?username=backlight314&label=👀%20visitors&color=555555&style=flat" />
 </p>
 
