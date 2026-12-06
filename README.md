@@ -29,5 +29,3 @@
 5. Seoul Salon
 
 </details>
-
-<p align="center"><sub>ask me about anything ✦ made with ❤️ & too much caffeine</sub></p>
